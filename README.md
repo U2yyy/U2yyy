@@ -1,26 +1,19 @@
-<p align="center"><img src="https://readme-typing-svg.herokuapp.com?font=Kalam&pause=1000&color=000000&center=true&width=450&lines=Profile+of+U2y;%E8%BF%B7%E3%81%88%E3%81%B0%E3%80%81%E6%95%97%E3%82%8C%E3%82%8B" alt="Typing SVG" /></p>
+![U2y — a cat watching the city lights beside a programmer’s desk](./assets/night.png)
 
-## 😋About me
+**Hi, I’m Jundong Li.** I build mobile apps with Flutter and Kotlin.<br>
+After hours, I tinker with voice chat, game mods and little tools for learning languages.
 
-- Name: U2y/JundongLi
-- Hometown: Enshi, Hubei Province in China
-- Undergraduate(2020.9-2024.6): civil engineering, Huazhong University of Science and Technology
-- Project
-  - [U2y-To-DoList](https://github.com/U2yyy/To-DoList)
-  - [U2y-go-go](https://github.com/U2yyy/go_go)
+## Selected projects
 
-## 📈Statistics
+<picture><source media="(max-width: 767px)" srcset="./assets/numen-small.svg"><img align="left" src="./assets/numen.svg" alt=""></picture>**[Numen Shared](https://github.com/U2yyy/numen-shared)**<br>
+Share an AI companion with friends in Minecraft and hear its voice in 3D.
 
-<div align="center">
-<span>&emsp;&emsp;</span>
-<img height="170px" src="https://github-readme-stats.vercel.app/api?username=U2yyy" /><span>&emsp;&emsp;</span><img height="170px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=U2yyy&layout=compact&langs_count=8" />
-<span>&emsp;&emsp;</span>
-</div>
+<picture><source media="(max-width: 767px)" srcset="./assets/mofish-small.svg"><img align="left" src="./assets/mofish.svg" alt=""></picture>**[MoFish](https://github.com/U2yyy/MoFish)**<br>
+Review vocabulary in your terminal. To anyone walking by, it looks like a build log.
 
+<picture><source media="(max-width: 767px)" srcset="./assets/phone-small.svg"><img align="left" src="./assets/phone.svg" alt=""></picture>**[Flutter Face Verification](https://github.com/U2yyy/flutter-h5-face-verification-poc)**<br>
+Test face verification from Baidu, Tencent and Alibaba Cloud in a Flutter WebView.
 
-<div align="center">
-    <img  src="https://github-readme-streak-stats.herokuapp.com/?user=U2yyy" />
-</div>
+## Writing
 
-
-## 📝<a href="https://u2yyy.github.io/" target="_blank">Recent Blog</a>
+[项目工程化总结](https://u2yyy.github.io/2025/12/29/项目工程化总结/)　·　[More on my blog →](https://u2yyy.github.io/)
